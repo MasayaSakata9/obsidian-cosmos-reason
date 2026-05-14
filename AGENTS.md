@@ -4,6 +4,11 @@ This repository is an Obsidian vault used as an external research memory for Cos
 
 ## Operating Rules
 
+- At the start of every Cosmos-Reason session, read `00_context/index.md`, `00_context/current-context.md`, `00_context/user-profile.md`, `10_projects/cosmos-reason/index.md`, and the latest notes in `90_logs/`.
+- Treat those notes as persistent memory, not as optional documentation.
+- Use the memory to preserve continuity: remember user preferences, prior decisions, failed attempts, current blockers, and next actions.
+- When the user asks for research, investigation, coding results, or decisions, write durable outcomes back to this vault before finishing when the information will help a future session.
+- Do not write a verbatim full chat transcript by default. Summarize intent, actions, results, decisions, and unresolved questions.
 - Use this vault to record important research trails, findings, failed attempts, assumptions, decisions, and next actions.
 - Before changing notes, run `git pull` when network authentication is available.
 - After adding or updating meaningful notes, commit and push the changes when GitHub authentication is available.
@@ -19,6 +24,7 @@ This repository is an Obsidian vault used as an external research memory for Cos
 ## Vault Structure
 
 - `00_inbox/`: unorganized notes and quick captures.
+- `00_context/`: persistent user, project, and session context that should be read before work.
 - `10_projects/`: project-specific research trails and work logs.
 - `20_references/`: summaries of papers, documentation, articles, repositories, and external sources.
 - `30_findings/`: reusable findings, hypotheses, lessons, and patterns.
@@ -30,6 +36,26 @@ This repository is an Obsidian vault used as an external research memory for Cos
 
 Use the template in `templates/default-note.md` unless another structure is clearly better for the note.
 Use the more specific templates for source summaries, findings, decisions, session logs, or experiments when they fit.
+
+## Memory Write Policy
+
+Write to this vault when any of these happen:
+
+- The user gives a durable preference, naming convention, workflow preference, or constraint.
+- A setup step succeeds or fails in a way future sessions should remember.
+- A research result, code path, command, benchmark, or prompt behavior will likely be reused.
+- A decision is made, rejected, renamed, or superseded.
+- A blocker remains unresolved and needs future follow-up.
+
+Use these destinations:
+
+- `00_context/user-profile.md`: durable user preferences and collaboration style.
+- `00_context/current-context.md`: current working state, active blockers, and next actions.
+- `90_logs/`: dated session summaries.
+- `30_findings/`: reusable lessons and research results.
+- `40_decisions/`: decisions and tradeoffs.
+
+Before final response, update `00_context/current-context.md` when the working state changed materially.
 
 Session logs should be prefixed with the date, for example:
 

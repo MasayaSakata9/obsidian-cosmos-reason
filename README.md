@@ -7,6 +7,7 @@ Start with `AGENTS.md` for operating instructions.
 ## Structure
 
 - `00_inbox/`: unorganized notes and quick captures
+- `00_context/`: persistent context that Codex should read before work
 - `10_projects/`: project-specific research trails and work logs
 - `20_references/`: summaries of papers, documentation, repositories, and external sources
 - `30_findings/`: reusable findings, hypotheses, lessons, and patterns

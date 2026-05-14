@@ -26,6 +26,7 @@ Maintain a durable research memory for Cosmos-Reason setup, inference, prompting
 
 ## Important Links
 
+- [[00_context/index|Persistent Context]]
 - [[20_references/index|References]]
 - [[30_findings/index|Findings]]
 - [[40_decisions/index|Decisions]]
@@ -35,5 +36,6 @@ Maintain a durable research memory for Cosmos-Reason setup, inference, prompting
 
 - Create or confirm the GitHub repository `MasayaSakata9/obsidian-cosmos-reason`.
 - Push the local vault once GitHub authentication is available.
+- Keep `00_context/current-context.md` updated as the session memory entrypoint.
 - Record baseline environment and inference checks.
 - Distill reusable prompt and experiment lessons into findings.
