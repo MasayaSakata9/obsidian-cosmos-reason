@@ -6,15 +6,15 @@ date: 2026-05-14
 tags: [setup, obsidian, git]
 ---
 
-# 2026-05-14 Setup Cosmos-Reason Brain
+# 2026-05-14 Setup obsidian-cosmos-reason
 
 ## Context
 Created an Obsidian vault for Cosmos-Reason work on an SSH host where the source checkout is already active and contains other work.
 
 ## Completed
 
-- Created `/workspace/cosmos-reason-brain` as a separate Obsidian vault and Git repository.
-- Added `cosmos-reason-brain/` to the parent repository local exclude file so it does not appear as parent repo work.
+- Created `/workspace/obsidian-cosmos-reason` as a separate Obsidian vault and Git repository.
+- Added `obsidian-cosmos-reason/` to the parent repository local exclude file so it does not appear as parent repo work.
 - Adapted the folder structure from `MasayaSakata9/obsidian-research`.
 - Added initial project, decision, index, template, and dashboard notes.
 
@@ -36,7 +36,7 @@ Created an Obsidian vault for Cosmos-Reason work on an SSH host where the source
 ## Next Actions
 
 - Revoke any PATs pasted into chat after use.
-- Create or confirm `MasayaSakata9/cosmos-reason-brain` on GitHub.
+- Create or confirm `MasayaSakata9/obsidian-cosmos-reason` on GitHub.
 - Push the local vault.
 - Start baseline environment and inference logs.
 

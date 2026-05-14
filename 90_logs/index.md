@@ -13,4 +13,4 @@ Session logs and handoff summaries live here.
 
 ## Recent Logs
 
-- [[90_logs/2026-05-14-setup-cosmos-reason-brain|Setup Cosmos-Reason brain]]
+- [[90_logs/2026-05-14-setup-obsidian-cosmos-reason|Setup obsidian-cosmos-reason]]

@@ -34,7 +34,7 @@ Use the more specific templates for source summaries, findings, decisions, sessi
 Session logs should be prefixed with the date, for example:
 
 ```text
-2026-05-14-setup-cosmos-reason-brain.md
+2026-05-14-setup-obsidian-cosmos-reason.md
 ```
 
 ## Note Quality Checklist
@@ -46,4 +46,3 @@ Session logs should be prefixed with the date, for example:
 - Link durable project work through the relevant folder index notes.
 - Check notes before commit to ensure no secrets or credentials were written.
 - Keep `status` current enough for dashboards and Bases views to be useful.
-

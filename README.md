@@ -1,4 +1,4 @@
-# cosmos-reason Brain
+# obsidian-cosmos-reason
 
 This repository is an Obsidian vault used as an external research memory for `cosmos-reason` work.
 

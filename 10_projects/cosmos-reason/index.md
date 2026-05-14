@@ -15,8 +15,8 @@ Maintain a durable research memory for Cosmos-Reason setup, inference, prompting
 
 - Source checkout: `/workspace`
 - Cookbook checkout: `/workspace/cosmos-cookbook`
-- Research memory vault: `/workspace/cosmos-reason-brain`
-- Expected GitHub remote: `https://github.com/MasayaSakata9/cosmos-reason-brain`
+- Research memory vault: `/workspace/obsidian-cosmos-reason`
+- Expected GitHub remote: `https://github.com/MasayaSakata9/obsidian-cosmos-reason`
 
 ## Current State
 
@@ -33,7 +33,7 @@ Maintain a durable research memory for Cosmos-Reason setup, inference, prompting
 
 ## Next Actions
 
-- Create or confirm the GitHub repository `MasayaSakata9/cosmos-reason-brain`.
+- Create or confirm the GitHub repository `MasayaSakata9/obsidian-cosmos-reason`.
 - Push the local vault once GitHub authentication is available.
 - Record baseline environment and inference checks.
 - Distill reusable prompt and experiment lessons into findings.
