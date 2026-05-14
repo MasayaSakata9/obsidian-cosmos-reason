@@ -1,30 +1,23 @@
-# cosmos-reason-brain
+# cosmos-reason Brain
 
-Obsidian vault for working notes around `cosmos-reason`.
+This repository is an Obsidian vault used as an external research memory for `cosmos-reason` work.
 
-This repository is intentionally separate from the `nvidia-cosmos/cosmos-reason2` checkout so project notes, prompts, experiment logs, and decisions can be shared without mixing with upstream source changes.
+Start with `AGENTS.md` for operating instructions.
 
-## Vault Map
+## Structure
 
-- `00_Inbox/`: quick captures before sorting.
-- `10_Project/`: project overview, setup notes, decisions, and task maps.
-- `20_Research/`: paper, documentation, and architecture notes.
-- `30_Experiments/`: runnable experiment plans and results.
-- `40_Prompts/`: prompt versions and evaluation notes.
-- `50_Logs/`: daily work logs.
-- `90_Templates/`: reusable note templates.
+- `00_inbox/`: unorganized notes and quick captures
+- `10_projects/`: project-specific research trails and work logs
+- `20_references/`: summaries of papers, documentation, repositories, and external sources
+- `30_findings/`: reusable findings, hypotheses, lessons, and patterns
+- `40_decisions/`: decisions, tradeoffs, rejected approaches, and reasons
+- `90_logs/`: Codex session logs and handoff summaries
+- `templates/`: reusable note templates
 
-## GitHub
+## Active Research
 
-Expected remote:
+- `10_projects/cosmos-reason/`: Cosmos-Reason setup, inference, prompt, and experiment memory.
 
-```bash
-git remote add origin git@github.com:MasayaSakata9/cosmos-reason-brain.git
-```
+## Repository Boundary
 
-If SSH is not configured on this host, use HTTPS instead:
-
-```bash
-git remote add origin https://github.com/MasayaSakata9/cosmos-reason-brain.git
-```
-
+This vault is intentionally separate from the `nvidia-cosmos/cosmos-reason2` checkout so notes, prompts, decisions, and experiment summaries can be shared without mixing with upstream source changes.

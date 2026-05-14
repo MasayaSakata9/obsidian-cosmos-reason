@@ -1,7 +1,6 @@
 {
   "alwaysUpdateLinks": true,
   "newFileLocation": "folder",
-  "newFileFolderPath": "00_Inbox",
+  "newFileFolderPath": "00_inbox",
   "attachmentFolderPath": "assets"
 }
-

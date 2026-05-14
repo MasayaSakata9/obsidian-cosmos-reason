@@ -1,0 +1,69 @@
+filters:
+  and:
+    - 'type != null'
+    - 'file.inFolder("templates") == false'
+
+properties:
+  file.name:
+    displayName: "Note"
+  type:
+    displayName: "Type"
+  project:
+    displayName: "Project"
+  status:
+    displayName: "Status"
+  date:
+    displayName: "Date"
+  file.mtime:
+    displayName: "Updated"
+
+views:
+  - type: table
+    name: "Active Work"
+    filters:
+      and:
+        - 'status != "complete"'
+        - 'status != "archived"'
+    order:
+      - file.name
+      - type
+      - project
+      - status
+      - date
+      - file.mtime
+
+  - type: table
+    name: "Findings"
+    filters:
+      and:
+        - 'type == "finding"'
+    order:
+      - file.name
+      - project
+      - status
+      - date
+      - file.mtime
+
+  - type: table
+    name: "Decisions"
+    filters:
+      and:
+        - 'type == "decision"'
+    order:
+      - file.name
+      - project
+      - status
+      - date
+      - file.mtime
+
+  - type: table
+    name: "References"
+    filters:
+      and:
+        - 'type == "reference"'
+    order:
+      - file.name
+      - project
+      - status
+      - date
+      - file.mtime

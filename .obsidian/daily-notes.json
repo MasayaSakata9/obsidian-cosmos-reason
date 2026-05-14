@@ -1,6 +1,5 @@
 {
-  "folder": "50_Logs",
+  "folder": "90_logs",
   "format": "YYYY-MM-DD",
-  "template": "90_Templates/Daily Note.md"
+  "template": "templates/session-log.md"
 }
-

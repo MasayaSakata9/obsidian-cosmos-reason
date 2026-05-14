@@ -1,11 +1,10 @@
-# OS / editor noise
-.DS_Store
-Thumbs.db
-
-# Obsidian local state
 .obsidian/workspace.json
 .obsidian/workspace-mobile.json
 .obsidian/cache/
+.obsidian/plugins/*/data.json
+.obsidian/plugins/*/cache/
+.trash/
+.DS_Store
 
 # Large local artifacts
 *.mp4
@@ -22,4 +21,3 @@ outputs/
 multi_outputs/
 input/
 inputs/
-
